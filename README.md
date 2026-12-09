@@ -79,6 +79,7 @@
 | [0085-maximal-rectangle](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0143-reorder-list) |
 | [0844-backspace-string-compare](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0844-backspace-string-compare) |
+| [0856-score-of-parentheses](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0856-score-of-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -102,6 +103,7 @@
 | [0831-masking-personal-information](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0831-masking-personal-information) |
 | [0833-find-and-replace-in-string](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0833-find-and-replace-in-string) |
 | [0844-backspace-string-compare](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0844-backspace-string-compare) |
+| [0856-score-of-parentheses](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0856-score-of-parentheses) |
 ## Memoization
 |  |
 | ------- |
@@ -154,4 +156,8 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0043-multiply-strings) |
 | [0844-backspace-string-compare](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0844-backspace-string-compare) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0856-score-of-parentheses](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0856-score-of-parentheses) |
 <!---LeetCode Topics End-->
