@@ -20,6 +20,7 @@
 | [0722-remove-comments](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0722-remove-comments) |
 | [0820-short-encoding-of-words](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0820-short-encoding-of-words) |
 | [0833-find-and-replace-in-string](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0833-find-and-replace-in-string) |
+| [0893-groups-of-special-equivalent-strings](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0893-groups-of-special-equivalent-strings) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -54,6 +55,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0138-copy-list-with-random-pointer) |
 | [0820-short-encoding-of-words](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0820-short-encoding-of-words) |
 | [0833-find-and-replace-in-string](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0833-find-and-replace-in-string) |
+| [0893-groups-of-special-equivalent-strings](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0893-groups-of-special-equivalent-strings) |
 ## Two Pointers
 |  |
 | ------- |
@@ -104,6 +106,7 @@
 | [0833-find-and-replace-in-string](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0833-find-and-replace-in-string) |
 | [0844-backspace-string-compare](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0856-score-of-parentheses) |
+| [0893-groups-of-special-equivalent-strings](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0893-groups-of-special-equivalent-strings) |
 ## Memoization
 |  |
 | ------- |
@@ -127,6 +130,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0075-sort-colors) |
 | [0833-find-and-replace-in-string](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0833-find-and-replace-in-string) |
+| [0893-groups-of-special-equivalent-strings](https://github.com/sarthakagarwalco/dsa-practise-problem-list/tree/master/0893-groups-of-special-equivalent-strings) |
 ## Quicksort
 |  |
 | ------- |
